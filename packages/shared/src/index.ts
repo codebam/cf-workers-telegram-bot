@@ -114,7 +114,7 @@ export async function markdownToHtml(s: string): Promise<string> {
 			const item = items[i];
 			if (!item) continue;
 			const prefix = ordered
-				? `${start !== '' && start !== undefined ? Number(start) + i : i + 1}\\. `
+				? `${start !== '' && start !== undefined ? Number(start) + i : i + 1}. `
 				: '• ';
 			result += `${prefix}${renderer.listitem(item)}\n`;
 		}
