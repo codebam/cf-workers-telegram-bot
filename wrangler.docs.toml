@@ -1,0 +1,12 @@
+# Static docs site: Worker with assets (migrated from the Pages project
+# cf-workers-telegram-bot-docs so the zone's min TLS 1.3 applies to the
+# custom domain; Pages custom domains ignore the zone TLS floor).
+name = "cf-workers-telegram-bot-docs"
+compatibility_date = "2026-12-15"
+
+[assets]
+directory = "./docs"
+
+[[routes]]
+pattern = "cf-workers-telegram-bot.codebam.ca"
+custom_domain = true

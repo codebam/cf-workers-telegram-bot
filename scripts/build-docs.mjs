@@ -3,10 +3,13 @@
  * Builds the static documentation site published at
  * https://cf-workers-telegram-bot.codebam.ca.
  *
- * The Cloudflare Pages project `cf-workers-telegram-bot-docs` runs
- * `npm run docs` and serves the `docs/` directory. It had been failing because
- * no such script existed any more: the old TypeDoc output documented a library
- * (`TelegramBot`, `TelegramApi`) that this repository stopped being years ago.
+ * Built by `npm run docs` and deployed as a Worker with static assets
+ * (`wrangler.docs.toml`, Worker `cf-workers-telegram-bot-docs`, custom domain
+ * cf-workers-telegram-bot.codebam.ca); it used to be a Cloudflare Pages
+ * project, which could not enforce the zone's minimum TLS 1.3. It had been
+ * failing because no such script existed any more: the old TypeDoc output
+ * documented a library (`TelegramBot`, `TelegramApi`) that this repository
+ * stopped being years ago.
  *
  * Model names and prices are read straight out of `packages/shared` so the
  * published pricing table cannot drift from what the bot actually charges.
