@@ -3,6 +3,8 @@
 # custom domain; Pages custom domains ignore the zone TLS floor).
 name = "cf-workers-telegram-bot-docs"
 compatibility_date = "2026-12-15"
+workers_dev = false
+preview_urls = false
 
 [assets]
 directory = "./docs"
